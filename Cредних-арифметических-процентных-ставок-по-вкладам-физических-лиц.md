@@ -1,9 +1,3 @@
-# Порядок расчета средних арифметических процентных ставок по вкладам физических лиц
-
-[Данные](https://www.cbr.ru/vfs/statistics/pdko/int_rat/regulatory_rates.xlsx)
-
-[Методика расчета](https://www.cbr.ru/Content/Document/File/132282/regulatory_rates_met.pdf)
-
 ## Источник данных
 
 Источником данных для расчета процентных ставок служит форма отчетсности 0409129, в которой кредитные организации группируют информацию по средневзвешенным процентным ставкам и передают регулятору.
@@ -54,3 +48,9 @@
 ![Ri](https://latex.codecogs.com/svg.image?\inline&space;R_{i}) - средневзвешенная процентная ставка по i-той кредитной организации, % годовых;
 
 ![n](https://latex.codecogs.com/svg.image?\inline&space;n) - количество организаций, участвующих в расчете;
+
+## Приложения
+
+[Данные](https://www.cbr.ru/vfs/statistics/pdko/int_rat/regulatory_rates.xlsx)
+
+[Методика расчета](https://www.cbr.ru/Content/Document/File/132282/regulatory_rates_met.pdf)
