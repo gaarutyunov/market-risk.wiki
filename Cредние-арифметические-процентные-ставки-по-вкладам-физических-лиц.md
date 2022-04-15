@@ -65,4 +65,4 @@
 
 [Данные](https://www.cbr.ru/vfs/statistics/pdko/int_rat/regulatory_rates.xlsx)
 
-[Методика расчета](https://www.cbr.ru/Content/Document/File/132282/regulatory_rates_met.pdf)
+[Методика расчета](/docs/regulatory_rates_met.pdf)
