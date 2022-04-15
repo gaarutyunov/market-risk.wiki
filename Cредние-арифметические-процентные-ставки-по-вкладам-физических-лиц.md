@@ -65,4 +65,4 @@
 
 [Данные](https://www.cbr.ru/vfs/statistics/pdko/int_rat/regulatory_rates.xlsx)
 
-[Методика расчета](gaarutyunov/market-risk/blob/master/docs/regulatory_rates_met.pdf)
+[Методика расчета](/gaarutyunov/market-risk/blob/master/docs/regulatory_rates_met.pdf)
